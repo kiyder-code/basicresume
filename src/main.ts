@@ -3,6 +3,7 @@ import heroImg from './assets/hero.png'
 import typescriptLogo from './assets/typescript.svg'
 import viteLogo from './assets/vite.svg'
 import { setupCounter } from './counter.ts'
+import imageofpurgatoryinjventoryLogo from './assets/imageofpurgatoryinjventory.png'
 
 interface Section {
   title: string;
@@ -28,14 +29,9 @@ const myProjectSections: Section[] = [
 ];
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 <section id="center">
-  <div class="hero">
-    <img src="${heroImg}" class="base" width="170" height="179">
-    <img src="${typescriptLogo}" class="framework" alt="TypeScript logo"/>
-    <img src="${viteLogo}" class="vite" alt="Vite logo" />
-  </div>
   <div>
     <h1>Kirk A. Cutchin</h1>
-    <p>Freelance programmer</p>
+    <p>Freelance programmer/Student</p>
   </div>
   
   <div class="button-row">
@@ -75,46 +71,70 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 
 <div class="basic-section">
   <h2 class="minor-headers">Resume()</h2>
-  <p>hello I am a p inside a div</p>
+
+  <article class="Project-section">
+    <h3 class="project-header">Link to my resume</h3>
+
+    <div class="project-body">
+      <div class="project-text">
+        <p>My resume</p>
+      </div>
+      <div class="project-image">
+        <img src="${imageofpurgatoryinjventoryLogo}" alt="ok" width="160" height="160"/>
+      </div>
+    </div>
+  
+  </article>
+</div>
+
+<div class="basic-section">
+  <h2 class="minor-headers">Projects()</h2>
+
+  <article class="Project-section">
+    <h3 class="project-header">Unreal Engine Game</h3>
+
+    <div class="project-body">
+      <div class="project-text">
+        <p>This section will be for my project I am currently working on </p>
+      </div>
+      <div class="project-image">
+        <img src="${imageofpurgatoryinjventoryLogo}" alt="TheGame" width="160" height="160"/>
+      </div>
+    </div>
+    <div class="project-languages">
+      <span class="tag">C++</span>
+      <span class="tag">something bro</span>
+      <span class="tag">Linux</span>
+    </div>
+  
+  </article>
 </div>
 
 <div class="basic-section">
   <h2 class="minor-headers">Work()</h2>
-  <p>hello I am a p inside a div</p>
+
+  <article class="Project-section">
+    <h3 class="project-header">nothing yet</h3>
+
+    <div class="project-body">
+      <div class="project-text">
+        <p>This section will be for my work or contributions I have made on GitHub </p>
+      </div>
+      <div class="project-image">
+        <img src="${imageofpurgatoryinjventoryLogo}" alt="TheGame" width="160" height="160"/>
+      </div>
+    </div>
+    <div class="project-languages">
+      <span class="tag">Nothing yet</span>
+    </div>
+  
+  </article>
 </div>
 
-<section id="next-steps">
-  <div id="docs">
-    <svg class="icon" role="presentation" aria-hidden="true"><use href="/icons.svg#documentation-icon"></use></svg>
-    <h2>Documentation</h2>
-    <p>Your questions, answered</p>
-    <ul>
-      <li>
-        <a href="https://vite.dev/" target="_blank">
-          <img class="logo" src="${viteLogo}" alt="" />
-          Explore Vite
-        </a>
-      </li>
-      <li>
-        <a href="https://www.typescriptlang.org" target="_blank">
-          <img class="button-icon" src="${typescriptLogo}" alt="">
-          Learn more
-        </a>
-      </li>
-    </ul>
-  </div>
-  <div id="social">
-    <svg class="icon" role="presentation" aria-hidden="true"><use href="/icons.svg#social-icon"></use></svg>
-    <h2>Connect with us</h2>
-    <p>Join the Vite community</p>
-    <ul>
-      <li><a href="https://github.com/vitejs/vite" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#github-icon"></use></svg>GitHub</a></li>
-      <li><a href="https://chat.vite.dev/" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#discord-icon"></use></svg>Discord</a></li>
-      <li><a href="https://x.com/vite_js" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#x-icon"></use></svg>X.com</a></li>
-      <li><a href="https://bsky.app/profile/vite.dev" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#bluesky-icon"></use></svg>Bluesky</a></li>
-    </ul>
-  </div>
-</section>
+
+<div class="basic-section">
+  <h3 class="project-header">Contact me on GitHub</h3>
+</div>
 
 <div class="ticks"></div>
 <section id="spacer"></section>
